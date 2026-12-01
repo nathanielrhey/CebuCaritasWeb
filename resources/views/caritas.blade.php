@@ -248,6 +248,7 @@
         <a href="#programs" class="hover:text-caritas-crimson transition-colors">Programs for the Poor</a>
         <a href="#assistance" class="hover:text-caritas-crimson transition-colors">How We Serve</a>
         <a href="#stories" class="hover:text-caritas-crimson transition-colors">Pastoral Impact</a>
+        <a href="{{ route('partners') }}" class="hover:text-caritas-crimson transition-colors">Our Partners</a>
       </nav>
 
       <!-- Action Buttons -->

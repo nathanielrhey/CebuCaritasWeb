@@ -16,4 +16,14 @@ class ExampleTest extends TestCase
 
         $response->assertStatus(200);
     }
+
+    public function test_the_partnership_directory_lists_partner_categories(): void
+    {
+        $response = $this->get('/partnerships');
+
+        $response->assertOk()
+            ->assertSee('Academic &amp; Educational Institutions', false)
+            ->assertSee('Corporate &amp; Foundation Partners', false)
+            ->assertSee('113+ Parish Caritas Units');
+    }
 }

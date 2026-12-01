@@ -42,6 +42,7 @@
       <nav aria-label="Main navigation" class="flex flex-wrap items-center gap-3 sm:gap-6 font-semibold text-base">
         <a href="{{ route('home') }}" class="hover:text-caritas-crimson">Home</a>
         <a href="{{ route('assistance') }}" class="hover:text-caritas-crimson">Seek Assistance</a>
+        <a href="{{ route('partners') }}" class="hover:text-caritas-crimson">Our Partners</a>
         <a href="{{ route('partnership') }}" aria-current="page" class="text-caritas-crimson">Partner With Us</a>
       </nav>
     </div>
